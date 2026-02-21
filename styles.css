@@ -1,0 +1,118 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+.calculator-background {
+    background-color: #343a40;
+    background: #1f1f1f;
+    background: linear-gradient(90deg, rgba(31, 31, 31, 1) 0%, rgba(52, 58, 64, 1) 35%, rgba(24, 24, 26, 1) 100%);    height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: auto;
+}
+
+.calculator-body {
+    border-radius: 12px;
+    width: 28%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: black;
+}
+
+.heading {
+    color: white;
+    text-align: center;
+    width: 100%;
+    height: 13%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.input-output {
+    width: 70%;
+    height: 10%;
+}
+.input-output input {
+    height: 100%;
+    width: 97%;
+    border-radius: 10px;
+    background-color: #3a3c3f;
+    border: none;
+    padding-left: 10px;
+    font-size: 20px;
+    color: white;
+}
+.keys {
+    height: 70%;
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.keys button {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+#key17 {
+    width: 130px;
+    border-radius: 30px;
+}
+
+
+
+@media (max-width: 999px) {
+    .calculator-body {
+        width: 35%;
+        }
+    .keys {
+        width: 72%;
+    }
+}
+
+@media (max-width: 850px) {
+    .calculator-body {
+        width: 50%;
+        }
+}
+@media (max-width: 768px) {
+    .calculator-body {
+        width: 53%;
+        };
+}
+@media (max-width: 678px) {
+    .calculator-body {
+        width: 60%;
+        };
+}
+@media (max-width: 595px) {
+    .calculator-body {
+        width: 70%;
+        }
+    .keys {
+        height: 80%;
+        width: 95%;
+    }
+}
+
+@media (max-width: 375px) {
+    .calculator-body {
+        width: 90%;
+        }
+    .keys {
+        height: 80%;
+        width: 100%;
+    }
+    button {
+        height: 100%;
+        width: 100%;
+    }
+}
